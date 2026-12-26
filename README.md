@@ -1,5 +1,5 @@
 # Amazon India Sales Dashboard
-**Tool used:** Microsoft Excel
+**Student:** Vikramaditya Mailapalli | **Tool used:** Microsoft Excel
 
 ## 1. Project overview
 This dashboard is a one-page view of an Amazon India order dataset. It follows the Sapphire IQ brief: Manoj presents it to his manager Ravi, who does not have a technical background. It answers how the business is doing, what sells, how many orders are lost, and which payment methods, fulfillment methods and states matter most.
